@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "companyId": "tesct coorp",
+    "filename": "JULY25_Salary Report(6)_1754243702517.xlsx",
+    "receivedAt": "2025-08-03T17:55:02.520Z"
+  },
+  {
+    "id": 2,
+    "companyId": "Electricity Company of Ghana",
+    "filename": "JULY25_Salary Report(6)_1754246222610.xlsx",
+    "receivedAt": "2025-08-03T18:37:02.624Z"
+  },
+  {
+    "id": 3,
+    "companyId": "Ghana Water Company",
+    "filename": "JULY25_Salary Report(6)_1754246281248.xlsx",
+    "receivedAt": "2025-08-03T18:38:01.249Z"
+  },
+  {
+    "id": 4,
+    "companyId": "Ghana Cocobod",
+    "filename": "JULY25_Salary Report(6)_1754246641250.xlsx",
+    "receivedAt": "2025-08-03T18:44:01.253Z"
+  },
+  {
+    "id": 5,
+    "companyId": "Ghana Bauxite Coop",
+    "filename": "JULY25_Salary Report(6)_1754247242062.xlsx",
+    "receivedAt": "2025-08-03T18:54:02.066Z"
+  }
+]
